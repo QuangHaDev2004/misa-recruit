@@ -370,3 +370,38 @@ html {
 .pagination-select:hover {
   border-color: var(--color-primary);
 }
+
+/* =================================
+Table Scrolling Enhancement
+================================= */
+
+/* Prevent the whole page from scrolling */
+body {
+  overflow-y: hidden;
+}
+
+.main {
+  height: calc(100vh - 48px);
+  min-height: unset; 
+  display: flex;
+  flex-direction: column;
+}
+
+.candidates-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0; 
+}
+
+.table {
+  flex: 0 1 auto;
+  overflow: auto; 
+  max-height: 100vh; 
+}
+
+.table tr th {
+  position: sticky;
+  top: -1px;
+  z-index: 1;
+}
