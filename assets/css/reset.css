@@ -1,0 +1,32 @@
+input {
+  border: none;
+  outline: none;
+  background-color: transparent;
+}
+
+a {
+  text-decoration: none;
+  color: var(--color-text);
+}
+
+button {
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+}
+
+select {
+  outline: none;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+  height: 8px;
+  background-color: #d9d9d9;
+  border-radius: 16px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #b1b1b1;
+  border-radius: 16px;
+}

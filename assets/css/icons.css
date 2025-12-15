@@ -1,0 +1,196 @@
+.icon {
+  mask-image: url("../icons/ICON.svg");
+  width: 20px;
+  height: 20px;
+  /* min-width: 20px; */
+  mask-repeat: no-repeat;
+  background-color: #c5ccd5;
+}
+
+.icon-default {
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.icon-sb-recruiment {
+  mask-position: -94px -113px;
+  width: 24px;
+  height: 24px;
+}
+
+.icon-switch-app {
+  width: 24px;
+  height: 24px;
+  background-image: url(https://amisplatform.misacdn.net/apps/recruit/icon-swich-app-white.248ca01677e3e31a.svg);
+}
+
+.icon-logo-recruitment {
+  width: 32px;
+  height: 32px;
+  background-image: url(https://amisplatform.misacdn.net/apps/recruit/logo-recruitment-new.d56a0096f9a2229b.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.icon-search {
+  color: #999;
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 100%;
+}
+
+.icon-notification-version {
+  background: url(https://amisplatform.misacdn.net/apps/recruit/icon-notification-version.d5e3dc604036ed5b.svg);
+}
+
+.icon-store {
+  background-image: url(https://cdnstore.misacdn.net/lib/static/cs-icon-store.svg);
+  width: 20px;
+  height: 20px;
+}
+
+.icon-invite-box {
+  background-image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMTEuNSIgY3k9IjUuNSIgcj0iMy41IiBzdHJva2U9IiM3NTc1NzUiIHN0cm9rZS13aWR0aD0iMiIvPgo8cGF0aCBkPSJNMy41MDYyOSAxNS43NDEzTDMuMTA2NTIgMTYuMjk2NUMxLjM5MTk2IDE4LjY3NzggMy4wOTM2OCAyMiA2LjAyODA0IDIySDE1Ljk3MkMxOC45MDYzIDIyIDIwLjYwOCAxOC42Nzc4IDE4Ljg5MzUgMTYuMjk2NUwxOC40OTM3IDE1Ljc0MTNDMTYuODAyNCAxMy4zOTIyIDE0LjA4NDUgMTIgMTEuMTg5OSAxMkgxMC44MTAxQzcuOTE1NTMgMTIgNS4xOTc2MSAxMy4zOTIyIDMuNTA2MjkgMTUuNzQxM1oiIHN0cm9rZT0iIzc1NzU3NSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPHBhdGggZD0iTTIxIDVWN1Y5IiBzdHJva2U9IiMyQ0EwMUMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CjxwYXRoIGQ9Ik0xOSA3SDIxSDIzIiBzdHJva2U9IiMyQ0EwMUMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+Cjwvc3ZnPgo=);
+  width: 32px;
+  height: 32px;
+}
+
+.icon-global {
+  mask-position: 0 -608px;
+  background-color: #6e737a;
+}
+
+.icon-bell {
+  mask-position: -2px -634px;
+  background-color: #6e737a;
+}
+
+.icon-help {
+  mask-position: -74px -610px;
+  background-color: #6e737a;
+}
+
+.icon-more {
+  mask-position: -50px -610px;
+  background-color: #6e737a;
+}
+
+.icon-sb {
+  mask-image: url("../icons/ICON.svg");
+  mask-repeat: no-repeat;
+  width: 24px;
+  height: 24px;
+  background-color: #c5ccd5;
+}
+
+.icon-sb-recruiment {
+  mask-position: -94px -113px;
+}
+
+.icon-sb-candidate {
+  mask-position: -24px -112px;
+}
+
+.icon-sb-calendar {
+  mask-position: -144px -113px;
+}
+
+.icon-sb-talent-pools {
+  mask-position: 0px -112px;
+}
+
+.icon-sb-recruitment-campaign {
+  mask-position: -73px -633px;
+  width: 22px;
+  height: 22px;
+}
+
+.icon-sb-task {
+  mask-position: -336px -113px;
+}
+
+.icon-email-ai-marketing {
+  mask-position: -160px -248px;
+}
+
+.icon-chat-box {
+  mask-position: -72px -845px;
+}
+
+.icon-sb-report {
+  mask-position: -72px -113px;
+}
+
+.icon-sb-setting {
+  mask-position: 0px -136px;
+}
+
+.icon-sb-other {
+  mask-position: -359px -614px;
+  background-color: #fff;
+}
+
+.icon-left {
+  mask-position: -60px -696px;
+  width: 20px;
+  height: 20px;
+  background-color: #fff;
+}
+
+.icon-right {
+  mask-position: -40px -696px;
+  width: 20px;
+  height: 20px;
+  background-color: #fff;
+}
+
+.icon-add {
+  mask-position: -20px -656px;
+  width: 20px;
+  height: 20px;
+  background-color: #fff;
+}
+
+.icon-down {
+  mask-position: -32px -48px;
+  width: 16px;
+  height: 16px;
+  background-color: #fff;
+}
+
+.icon-ai-search {
+  width: 24px;
+  height: 24px;
+}
+
+.icon-tb {
+  mask-image: url("../icons/ICON.svg");
+  mask-repeat: no-repeat;
+  width: 20px;
+  height: 20px;
+  background-color: #7a8188;
+}
+
+.icon-filter {
+  mask-position: -40px -656px;
+}
+
+.icon-export {
+  mask-position: -60px -656px;
+}
+
+.icon-interactive-history {
+  mask-position: 0 -844px;
+  width: 24px;
+  height: 24px;
+}
+
+.icon-setting-column {
+  mask-position: -24px -608px;
+  width: 24px;
+  height: 24px;
+}
