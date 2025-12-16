@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="./assets/css/icons.css" />
     <link rel="stylesheet" href="./assets/css/button.css" />
     <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/notyf@3/notyf.min.css">
   </head>
 
   <body>
@@ -271,6 +272,11 @@
               >
                 <div class="icon-tb icon-setting-column"></div>
               </div>
+              <div
+                class="btn-toolbar display-flex align-items-center justify-content-center cursor-pointer"
+              >
+                <div class="icon-tb icon-delete"></div>
+              </div>
             </div>
           </div>
 
@@ -334,7 +340,7 @@
           <h2 id="popup-title">Thêm ứng viên</h2>
           <div class="icon icon-closed" id="btn-close-popup"></div>
         </div>
-        <form id="candidate-form">
+        <form id="candidate-form" novalidate>
           <div class="popup-body p-6">
             <div class="import-cv p-3 flex-direction-column">
               <div class="file-msg">Kéo thả hoặc bấm vào đây để tải CV lên</div>
@@ -359,7 +365,7 @@
                 />
               </label>
               <div class="right-content mr-2 flex-1">
-                <div class="m-row fullname-row mb-3">
+                <div class="m-row fullname-row mb-3 mt-4">
                   <div class="label-input fz-14 mb-1">
                     Họ và tên
                     <span class="color-red fz-14">*</span>
@@ -387,7 +393,6 @@
                       id="candidate-dob"
                       name="dob"
                     />
-                    
                   </div>
                   <div class="sex w-50">
                     <div class="label-input fz-14 mb-1">Giới tính</div>
@@ -418,7 +423,6 @@
                       name="email"
                       required
                     />
-                    
                   </div>
                 </div>
                 <div class="m-row display-flex gap-2 mb-3">
@@ -454,7 +458,10 @@
                         id="candidate-training-place"
                         name="trainingPlace"
                       />
-                      <span class="error-msg color-red fz-12" id="error-name"></span>
+                      <span
+                        class="error-msg color-red fz-12"
+                        id="error-name"
+                      ></span>
                     </div>
                   </div>
                 </div>
@@ -469,7 +476,10 @@
                       id="candidate-address"
                       name="address"
                     />
-                    <span class="error-msg color-red fz-12" id="error-name"></span>
+                    <span
+                      class="error-msg color-red fz-12"
+                      id="error-name"
+                    ></span>
                   </div>
                 </div>
                 <div class="m-row display-flex gap-2 mb-3">
@@ -484,7 +494,10 @@
                         id="candidate-training-level"
                         name="trainingLevel"
                       />
-                      <span class="error-msg color-red fz-12" id="error-name"></span>
+                      <span
+                        class="error-msg color-red fz-12"
+                        id="error-name"
+                      ></span>
                     </div>
                   </div>
                   <div class="birthdate w-50">
@@ -498,7 +511,10 @@
                         id="candidate-training-major"
                         name="trainingMajor"
                       />
-                      <span class="error-msg color-red fz-12" id="error-name"></span>
+                      <span
+                        class="error-msg color-red fz-12"
+                        id="error-name"
+                      ></span>
                     </div>
                   </div>
                 </div>
@@ -517,7 +533,10 @@
                       name="applyDate"
                       required
                     />
-                    <span class="error-msg color-red fz-12" id="error-name"></span>
+                    <span
+                      class="error-msg color-red fz-12"
+                      id="error-name"
+                    ></span>
                   </div>
                   <div class="birthdate w-50">
                     <div class="label-input fz-14 mb-1">Vị trí công việc</div>
@@ -530,7 +549,10 @@
                         id="candidate-job-position"
                         name="jobPosition"
                       />
-                      <span class="error-msg color-red fz-12" id="error-name"></span>
+                      <span
+                        class="error-msg color-red fz-12"
+                        id="error-name"
+                      ></span>
                     </div>
                   </div>
                 </div>
@@ -548,7 +570,10 @@
                       id="candidate-work-description"
                       name="workDescription"
                     ></textarea>
-                    <span class="error-msg color-red fz-12" id="error-name"></span>
+                    <span
+                      class="error-msg color-red fz-12"
+                      id="error-name"
+                    ></span>
                   </div>
                 </div>
               </div>
@@ -574,6 +599,79 @@
         </form>
       </div>
     </div>
+    <div
+      id="confirm-modal"
+      class="popup-container d-none"
+      style="z-index: 9999; background: rgba(0, 0, 0, 0.4)"
+    >
+      <div class="popup-content" style="width: 450px; min-height: auto">
+        <div class="popup-header">
+          <h3 style="font-size: 18px; font-weight: 700">Thông báo</h3>
+          <div class="icon icon-closed btn-confirm-no"></div>
+        </div>
+        <div class="popup-body p-6">
+          <p style="font-size: 14px">
+            Dữ liệu đã thay đổi, bạn có muốn đóng không?
+          </p>
+        </div>
+        <div class="popup-footer" style="justify-content: flex-end; gap: 8px">
+          <button
+            class="btn btn-secondary btn-confirm-no"
+            style="min-width: 80px"
+          >
+            Không
+          </button>
+          <button
+            class="btn btn-primary btn-confirm-yes"
+            style="min-width: 80px"
+          >
+            Có
+          </button>
+        </div>
+      </div>
+    </div>
+    <div
+      id="confirm-modal"
+      class="popup-container d-none"
+      style="z-index: 9999; background: rgba(0, 0, 0, 0.4)"
+    >
+      <div class="popup-content" style="width: 450px; min-height: auto">
+        <div class="popup-header">
+          <h3 id="modal-title" style="font-size: 18px; font-weight: 700">
+            Xóa ứng viên
+          </h3>
+          <div class="icon icon-closed btn-confirm-no"></div>
+        </div>
+        <div class="popup-body p-6">
+          <p id="modal-message" style="font-size: 14px; line-height: 1.5">
+            Nếu bạn xóa ứng viên tất cả các dữ liệu liên quan đến ứng viên bao
+            gồm:
+            <b
+              >email trao đổi, quá trình ứng tuyển, đánh giá, các tệp đính
+              kèm,..</b
+            >
+            sẽ bị xóa và <b>không thể phục hồi lại được.</b> <br /><br />
+            Bạn có chắc chắn muốn xóa ứng viên này không?
+          </p>
+        </div>
+        <div class="popup-footer" style="justify-content: flex-end; gap: 8px">
+          <button
+            class="btn btn-secondary btn-confirm-no"
+            style="min-width: 80px"
+          >
+            Không
+          </button>
+          <button
+            class="btn btn-red btn-confirm-yes"
+            id="btn-confirm-delete-bulk"
+            style="min-width: 80px; background-color: #eb5757"
+          >
+            Có, xóa ứng viên
+          </button>
+        </div>
+      </div>
+    </div>
     <script type="module" src="./js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/notyf@3/notyf.min.js"></script>
   </body>
 </html>

@@ -1,7 +1,7 @@
 import { defaultCandidates } from "./data/candidate-data.js";
 import { StorageUtils } from "./ultils/storage.js";
 import { paginate } from "./ultils/pagination.js";
-import { CandidateFeature } from "./features/candidate.js";
+import { CandidateFeature } from "./features/candidate/candidate.js";
 import { SidebarFeature } from "./components/sidebar.js";
 import { renderCandidateTable } from "./components/table.js";
 import { PaginationComponent } from "./components/pagination.js";
@@ -29,11 +29,20 @@ function refresh() {
     }, { total: all.length, current: state.currentPage, limit: state.recordsPerPage, count: paged.data.length });
 }
 
+// Gán sự kiện cho các nút điều khiển
 ui.prev.onclick = () => { if (state.currentPage > 1) { state.currentPage--; refresh(); } };
-ui.next.onclick = () => { if (state.currentPage < Math.ceil((StorageUtils.get("candidates") || []).length / state.recordsPerPage)) { state.currentPage++; refresh(); } };
+ui.next.onclick = () => { 
+    const total = (StorageUtils.get("candidates") || []).length;
+    if (state.currentPage < Math.ceil(total / state.recordsPerPage)) { state.currentPage++; refresh(); } 
+};
 ui.select.onchange = (e) => { state.recordsPerPage = +e.target.value; state.currentPage = 1; refresh(); };
-window.oncandidateDataChanged = () => { state.currentPage = 1; refresh(); };
 
+window.addEventListener("candidateDataChanged", () => {
+    state.currentPage = 1; 
+    refresh();             
+});
+
+// Khởi tạo các thành phần
 SidebarFeature.init();
 CandidateFeature.init();
 refresh();

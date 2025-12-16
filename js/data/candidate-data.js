@@ -20,7 +20,7 @@ export const defaultCandidates = [
     id: 2,
     name: "Trần Thị B",
     avatar:
-      "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+      "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0912345678",
     email: "tranthib@gmail.com",
     birthDate: "10/08/2024",
@@ -37,7 +37,7 @@ export const defaultCandidates = [
     id: 3,
     name: "Lê Văn C",
     avatar:
-      "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+      "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0909988776",
     email: "levanc@gmail.com",
     birthDate: "22/03/2023",
@@ -54,7 +54,7 @@ export const defaultCandidates = [
     id: 4,
     name: "Phạm Thị D",
     avatar:
-      "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+      "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0978123456",
     email: "phamthid@gmail.com",
     birthDate: "05/05/2024",
@@ -71,7 +71,7 @@ export const defaultCandidates = [
     id: 5,
     name: "Hoàng Văn E",
     avatar:
-      "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+      "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0903123456",
     email: "hoangvane@gmail.com",
     birthDate: "11/11/2023",
@@ -88,7 +88,7 @@ export const defaultCandidates = [
     id: 6,
     name: "Vũ Thị F",
     avatar:
-      "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+      "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0988123987",
     email: "vuthif@gmail.com",
     birthDate: "19/09/2024",
@@ -105,7 +105,7 @@ export const defaultCandidates = [
     id: 7,
     name: "Đặng Văn G",
     avatar:
-      "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+      "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0911222333",
     email: "dangvang@gmail.com",
     birthDate: "30/01/2023",
@@ -122,7 +122,7 @@ export const defaultCandidates = [
     id: 8,
     name: "Ngô Thị H",
     avatar:
-      "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+      "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0944556677",
     email: "ngothih@gmail.com",
     birthDate: "14/02/2024",
@@ -139,7 +139,7 @@ export const defaultCandidates = [
     id: 9,
     name: "Bùi Văn I",
     avatar:
-      "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+      "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0933445566",
     email: "buivani@gmail.com",
     birthDate: "09/09/2023",
@@ -156,7 +156,7 @@ export const defaultCandidates = [
     id: 10,
     name: "Đỗ Thị K",
     avatar:
-      "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+      "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0966778899",
     email: "dothik@gmail.com",
     birthDate: "25/12/2024",
@@ -172,7 +172,7 @@ export const defaultCandidates = [
   {
     id: 11,
     name: "Nguyễn Minh L",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0912345679",
     email: "nguyenminhl@gmail.com",
     birthDate: "11/01/2023",
@@ -188,7 +188,7 @@ export const defaultCandidates = [
   {
     id: 12,
     name: "Trần Thị M",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0987654322",
     email: "tranthim@gmail.com",
     birthDate: "20/02/2024",
@@ -204,7 +204,7 @@ export const defaultCandidates = [
   {
     id: 13,
     name: "Lê Văn N",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0901234567",
     email: "levann@gmail.com",
     birthDate: "15/03/2023",
@@ -220,7 +220,7 @@ export const defaultCandidates = [
   {
     id: 14,
     name: "Phạm Thị P",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0978123457",
     email: "phamthip@gmail.com",
     birthDate: "30/04/2024",
@@ -236,7 +236,7 @@ export const defaultCandidates = [
   {
     id: 15,
     name: "Hoàng Văn Q",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0903123457",
     email: "hoangvanq@gmail.com",
     birthDate: "25/05/2023",
@@ -252,7 +252,7 @@ export const defaultCandidates = [
   {
     id: 16,
     name: "Vũ Thị R",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0988123988",
     email: "vuthir@gmail.com",
     birthDate: "10/06/2024",
@@ -268,7 +268,7 @@ export const defaultCandidates = [
   {
     id: 17,
     name: "Đặng Văn S",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0911222334",
     email: "dangvans@gmail.com",
     birthDate: "05/07/2023",
@@ -284,7 +284,7 @@ export const defaultCandidates = [
   {
     id: 18,
     name: "Ngô Thị T",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0944556678",
     email: "ngothit@gmail.com",
     birthDate: "12/08/2024",
@@ -300,7 +300,7 @@ export const defaultCandidates = [
   {
     id: 19,
     name: "Bùi Văn U",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0933445567",
     email: "buivanu@gmail.com",
     birthDate: "18/09/2023",
@@ -316,7 +316,7 @@ export const defaultCandidates = [
   {
     id: 20,
     name: "Đỗ Thị V",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0966778890",
     email: "dothiv@gmail.com",
     birthDate: "28/10/2024",
@@ -332,7 +332,7 @@ export const defaultCandidates = [
   {
     id: 21,
     name: "Phan Văn X",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0912987654",
     email: "phanvanx@gmail.com",
     birthDate: "03/11/2023",
@@ -348,7 +348,7 @@ export const defaultCandidates = [
   {
     id: 22,
     name: "Mai Thị Y",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0987123456",
     email: "maithiy@gmail.com",
     birthDate: "19/12/2024",
@@ -364,7 +364,7 @@ export const defaultCandidates = [
   {
     id: 23,
     name: "Dương Văn Z",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0909876543",
     email: "duongvanz@gmail.com",
     birthDate: "22/01/2023",
@@ -380,7 +380,7 @@ export const defaultCandidates = [
   {
     id: 24,
     name: "Võ Thị A",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0977654321",
     email: "vothia@gmail.com",
     birthDate: "08/02/2024",
@@ -396,7 +396,7 @@ export const defaultCandidates = [
   {
     id: 25,
     name: "Lý Văn B",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0965432109",
     email: "lyvanb@gmail.com",
     birthDate: "14/03/2023",
@@ -412,7 +412,7 @@ export const defaultCandidates = [
   {
     id: 26,
     name: "Châu Thị C",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0943210987",
     email: "chauthic@gmail.com",
     birthDate: "29/05/2024",
@@ -428,7 +428,7 @@ export const defaultCandidates = [
   {
     id: 27,
     name: "Tô Văn D",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0921098765",
     email: "tovand@gmail.com",
     birthDate: "01/06/2023",
@@ -444,7 +444,7 @@ export const defaultCandidates = [
   {
     id: 28,
     name: "Hồ Thị E",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0998765432",
     email: "hothie@gmail.com",
     birthDate: "17/07/2024",
@@ -460,7 +460,7 @@ export const defaultCandidates = [
   {
     id: 29,
     name: "Sơn Văn F",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0987654321",
     email: "sonvanf@gmail.com",
     birthDate: "23/08/2023",
@@ -476,7 +476,7 @@ export const defaultCandidates = [
   {
     id: 30,
     name: "Tạ Thị G",
-    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/default-avatar.png",
+    avatar: "https://amisapp.misa.vn/recruitment/APIS/g1/RecruitmentAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg",
     phone: "0912345678",
     email: "tathig@gmail.com",
     birthDate: "09/09/2024",
