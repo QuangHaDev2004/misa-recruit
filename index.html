@@ -209,7 +209,10 @@
         >
           <div class="title-left">Ứng viên</div>
           <div class="title-right display-flex align-items-center">
-            <button class="btn-primary display-flex align-items-center gap-2">
+            <button
+              class="btn-primary display-flex align-items-center gap-2"
+              id="btn-add-candidate"
+            >
               <div class="icon icon-add"></div>
               <div class="title-name">Thêm ứng viên</div>
             </button>
@@ -296,6 +299,7 @@
                   <th>Ngày ứng tuyển</th>
                   <th>Vị trí công việc</th>
                   <th>Mô tả công việc</th>
+                  <th></th>
                 </tr>
               </thead>
               <tbody></tbody>
@@ -323,7 +327,253 @@
         </div>
       </main>
     </div>
-
+    <!-- Popup Create & Edit -->
+    <div class="popup-container d-none" id="add-candidate-popup">
+      <div class="popup-content">
+        <div class="popup-header">
+          <h2 id="popup-title">Thêm ứng viên</h2>
+          <div class="icon icon-closed" id="btn-close-popup"></div>
+        </div>
+        <form id="candidate-form">
+          <div class="popup-body p-6">
+            <div class="import-cv p-3 flex-direction-column">
+              <div class="file-msg">Kéo thả hoặc bấm vào đây để tải CV lên</div>
+              <div class="file-msg2 text-gray mt-2">
+                Chấp nhận file .doc, .docx, .pdf, .jpg, .jpeg, .png
+                <span> (Dung lượng &lt; hơn 15 Mb) </span>
+              </div>
+            </div>
+            <div class="infor-candidate mt-3 display-flex">
+              <label class="avatar">
+                <div
+                  class="show-image custom-center display-flex ng-star-inserted"
+                >
+                  <span>Ảnh</span>
+                </div>
+                <input
+                  type="file"
+                  accept="image/*"
+                  class="hidden-input"
+                  id="candidate-avatar"
+                  name="avatarFile"
+                />
+              </label>
+              <div class="right-content mr-2 flex-1">
+                <div class="m-row fullname-row mb-3">
+                  <div class="label-input fz-14 mb-1">
+                    Họ và tên
+                    <span class="color-red fz-14">*</span>
+                  </div>
+                  <div class="streaming-field-container">
+                    <input
+                      type="text"
+                      maxlength="255"
+                      class="field-row-input w-full"
+                      placeholder="Nhập họ và tên"
+                      id="candidate-name"
+                      name="name"
+                      required
+                    />
+                  </div>
+                </div>
+                <div class="m-row display-flex gap-2 mb-3">
+                  <div class="birthdate w-50">
+                    <div class="label-input fz-14 mb-1">Ngày sinh</div>
+                    <input
+                      type="date"
+                      maxlength="255"
+                      class="field-row-input w-full"
+                      placeholder="dd/MM/yyyy"
+                      id="candidate-dob"
+                      name="dob"
+                    />
+                    
+                  </div>
+                  <div class="sex w-50">
+                    <div class="label-input fz-14 mb-1">Giới tính</div>
+                    <select
+                      id="candidate-gender"
+                      name="gender"
+                      class="field-row-input"
+                    >
+                      <option value="">Chọn giới tính</option>
+                      <option value="Nam">Nam</option>
+                      <option value="Nữ">Nữ</option>
+                      <option value="Khác">Khác</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="m-row fullname-row mb-3">
+                  <div class="label-input fz-14 mb-1">
+                    Email
+                    <span class="color-red fz-14">*</span>
+                  </div>
+                  <div class="streaming-field-container">
+                    <input
+                      type="email"
+                      maxlength="255"
+                      class="field-row-input w-full"
+                      placeholder="Nhập email"
+                      id="candidate-email"
+                      name="email"
+                      required
+                    />
+                    
+                  </div>
+                </div>
+                <div class="m-row display-flex gap-2 mb-3">
+                  <div class="birthdate w-50">
+                    <div class="label-input fz-14 mb-1">
+                      Số điện thoại
+                      <span class="color-red fz-14">*</span>
+                    </div>
+                    <div class="streaming-field-container">
+                      <input
+                        type="tel"
+                        maxlength="255"
+                        class="field-row-input w-full"
+                        placeholder="Nhập số điện thoại"
+                        id="candidate-phone"
+                        name="phone"
+                        required
+                      />
+                      <span
+                        class="error-msg color-red fz-12"
+                        id="error-name"
+                      ></span>
+                    </div>
+                  </div>
+                  <div class="birthdate w-50">
+                    <div class="label-input fz-14 mb-1">Nơi đào tạo</div>
+                    <div class="streaming-field-container">
+                      <input
+                        type="text"
+                        maxlength="255"
+                        class="field-row-input w-full"
+                        placeholder="Nhập nơi đào tạo"
+                        id="candidate-training-place"
+                        name="trainingPlace"
+                      />
+                      <span class="error-msg color-red fz-12" id="error-name"></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="m-row fullname-row mb-3">
+                  <div class="label-input fz-14 mb-1">Địa chỉ</div>
+                  <div class="streaming-field-container">
+                    <input
+                      type="text"
+                      maxlength="255"
+                      class="field-row-input w-full"
+                      placeholder="Nhập địa chỉ"
+                      id="candidate-address"
+                      name="address"
+                    />
+                    <span class="error-msg color-red fz-12" id="error-name"></span>
+                  </div>
+                </div>
+                <div class="m-row display-flex gap-2 mb-3">
+                  <div class="birthdate w-50">
+                    <div class="label-input fz-14 mb-1">Trình độ đào tạo</div>
+                    <div class="streaming-field-container">
+                      <input
+                        type="text"
+                        maxlength="255"
+                        class="field-row-input w-full"
+                        placeholder="Nhập trình độ đào tạo"
+                        id="candidate-training-level"
+                        name="trainingLevel"
+                      />
+                      <span class="error-msg color-red fz-12" id="error-name"></span>
+                    </div>
+                  </div>
+                  <div class="birthdate w-50">
+                    <div class="label-input fz-14 mb-1">Chuyên ngành</div>
+                    <div class="streaming-field-container">
+                      <input
+                        type="text"
+                        maxlength="255"
+                        class="field-row-input w-full"
+                        placeholder="Nhập chuyên ngành"
+                        id="candidate-training-major"
+                        name="trainingMajor"
+                      />
+                      <span class="error-msg color-red fz-12" id="error-name"></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="m-row display-flex gap-2 mb-3">
+                  <div class="birthdate w-50">
+                    <div class="label-input fz-14 mb-1">
+                      Ngày ứng tuyển
+                      <span class="color-red fz-14">*</span>
+                    </div>
+                    <input
+                      type="date"
+                      maxlength="255"
+                      class="field-row-input w-full"
+                      placeholder="dd/MM/yyyy"
+                      id="candidate-apply-date"
+                      name="applyDate"
+                      required
+                    />
+                    <span class="error-msg color-red fz-12" id="error-name"></span>
+                  </div>
+                  <div class="birthdate w-50">
+                    <div class="label-input fz-14 mb-1">Vị trí công việc</div>
+                    <div class="streaming-field-container">
+                      <input
+                        type="text"
+                        maxlength="255"
+                        class="field-row-input w-full"
+                        placeholder="Nhập vị trí công việc"
+                        id="candidate-job-position"
+                        name="jobPosition"
+                      />
+                      <span class="error-msg color-red fz-12" id="error-name"></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="m-row fullname-row mb-3">
+                  <div class="label-input fz-14 mb-1">Mô tả công việc</div>
+                  <div class="streaming-field-container">
+                    <textarea
+                      class="textarea w-full"
+                      spellcheck="true"
+                      tabindex="0"
+                      role="textbox"
+                      aria-multiline="true"
+                      style="height: 98.4px"
+                      placeholder="Nhập mô tả công việc"
+                      id="candidate-work-description"
+                      name="workDescription"
+                    ></textarea>
+                    <span class="error-msg color-red fz-12" id="error-name"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div id="popup-errors" class="popup-errors"></div>
+          </div>
+          <div class="popup-footer">
+            <button
+              class="btn btn-secondary btn-close-popup"
+              id="btn-cancel-popup"
+              type="button"
+            >
+              Hủy
+            </button>
+            <button
+              class="btn btn-primary"
+              id="btn-save-candidate"
+              type="submit"
+            >
+              Lưu
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
     <script type="module" src="./js/main.js"></script>
   </body>
 </html>
