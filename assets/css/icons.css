@@ -175,6 +175,12 @@
   background-color: #7a8188;
 }
 
+.icon-tb.disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
 .icon-filter {
   mask-position: -40px -656px;
 }
@@ -193,4 +199,15 @@
   mask-position: -24px -608px;
   width: 24px;
   height: 24px;
+}
+
+.icon-close {
+  mask-position: -73px -136px;
+  width: 22px;
+  height: 22px;
+  background-color: #666666;
+}
+
+.icon-edit {
+  mask-position: -180px -656px;
 }

@@ -15,18 +15,27 @@ button {
   background-color: transparent;
 }
 
-select {
+select,
+textarea {
   outline: none;
+}
+
+textarea {
+  resize: none;
 }
 
 ::-webkit-scrollbar {
   width: 4px;
   height: 8px;
-  background-color: #d9d9d9;
+  background-color: #fff;
   border-radius: 16px;
 }
 
 ::-webkit-scrollbar-thumb {
-  background-color: #b1b1b1;
+  background-color: #d9d9d9;
   border-radius: 16px;
+}
+
+.table::-webkit-scrollbar-track {
+  margin-top: 48px;
 }
