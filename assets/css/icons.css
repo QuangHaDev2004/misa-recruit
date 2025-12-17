@@ -218,7 +218,7 @@
   height: 20px;
   min-width: 20px;
   mask-position: -220px -656px;
-  background-color: #7a8188;
+  background-color: red;
   cursor: pointer;
   z-index: 5;
 }

@@ -643,12 +643,25 @@ body {
 
 .field-row-input:focus, 
 .textarea:focus {
-    outline: none;
-    border-color: #0075FF !important;
-    box-shadow: 0 0 4px rgba(0, 117, 255, 0.2);
+  outline: none;
+  border-color: #0075FF !important;
+  box-shadow: 0 0 4px rgba(0, 117, 255, 0.2);
 }
 
 /* Đổi màu viền input khi có lỗi */
 .field-row-input.is-invalid {
-    border: 1px solid #ff4d4d !important;
+  border: 1px solid #ff4d4d !important;
+}
+
+.btn-toolbar.disabled {
+  cursor: not-allowed !important;
+  opacity: 0.5; 
+}
+
+.btn-toolbar.disabled .icon-delete{
+  background-color: #7a8188;
+}
+
+.btn-toolbar.disabled * {
+    pointer-events: none;
 }

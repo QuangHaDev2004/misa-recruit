@@ -58,3 +58,7 @@
 .btn-toolbar:hover .icon-tb {
   background-color: var(--color-primary);
 }
+
+.btn-toolbar:hover .icon-red {
+  background-color: red;
+}

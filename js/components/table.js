@@ -1,14 +1,17 @@
 import { formatDate } from "../ultils/format.js";
 
 export function renderCandidateTable(container, data) {
-    const DEFAULT_AVATAR = "./assets/images/avatar-account.png";
+  const DEFAULT_AVATAR = "./assets/images/avatar-account.png";
 
-    container.innerHTML = data.map(item => {
-        const avatarSrc = item.avatar || DEFAULT_AVATAR;
+  container.innerHTML = data
+    .map((item) => {
+      const avatarSrc = item.avatar || DEFAULT_AVATAR;
 
-        return `
+      return `
             <tr>
-                <td><input type="checkbox" class="table-checkbox" value="${item.id}" /></td>
+                <td><input type="checkbox" class="table-checkbox" value="${
+                  item.id
+                }" /></td>
                 <td>
                     <div class="table-name display-flex align-items-center gap-2">
                         <div class="avatar">
@@ -29,9 +32,12 @@ export function renderCandidateTable(container, data) {
                 <td>${item.position || item.jobPosition || ""}</td>
                 <td>${item.description || item.workDescription || ""}</td>
                 <td class="sticky-col">
-                    <div class="icon icon-edit btn-edit-row" data-id="${item.id}"></div>
+                    <div class="icon icon-edit btn-edit-row" data-id="${
+                      item.id
+                    }"></div>
                 </td>
             </tr>
         `;
-    }).join("");
+    })
+    .join("");
 }
